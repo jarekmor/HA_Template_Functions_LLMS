@@ -1,0 +1,235 @@
+# Home Assistant Template Functions
+> Complete reference for all Jinja2 template functions, filters, and tests custom to Home Assistant.
+
+Home Assistant extends the Jinja2 template engine with custom functions for areas, devices,
+entities, states, floors, labels, date/time, math, strings, regex, encoding, and more.
+Each link points to a dedicated page with full parameter descriptions, return values, and examples.
+
+Total functions: 189
+Source: https://www.home-assistant.io/template-functions/
+Generated: 2026-04-06
+
+## Related Documentation
+- [Templating Overview](https://www.home-assistant.io/docs/templating/): Introduction to Home Assistant templates
+- [Template Functions Index](https://www.home-assistant.io/template-functions/): This page
+
+## Areas
+- [`area_devices`](https://www.home-assistant.io/template-functions/area_devices/): Returns a list of device IDs associated with a given area.
+- [`area_entities`](https://www.home-assistant.io/template-functions/area_entities/): Returns a list of entity IDs associated with a given area.
+- [`area_id`](https://www.home-assistant.io/template-functions/area_id/): Returns the area ID for a given area name, entity ID, or device ID.
+- [`area_name`](https://www.home-assistant.io/template-functions/area_name/): Returns the friendly name of an area from its ID, entity ID, or device ID.
+- [`areas`](https://www.home-assistant.io/template-functions/areas/): Returns a list of all area IDs in your Home Assistant instance.
+
+## Collections
+- [`attr`](https://www.home-assistant.io/template-functions/attr/): Reads an attribute from an object when the attribute name comes from a variable.
+- [`batch`](https://www.home-assistant.io/template-functions/batch/): Splits a list into smaller batches of a specified size.
+- [`combine`](https://www.home-assistant.io/template-functions/combine/): Merges multiple dictionaries into one.
+- [`dictsort`](https://www.home-assistant.io/template-functions/dictsort/): Sorts a dictionary by its keys or values, returning a list of key/value pairs.
+- [`difference`](https://www.home-assistant.io/template-functions/difference/): Returns items in the first list but not in the second (set difference).
+- [`first`](https://www.home-assistant.io/template-functions/first/): Returns the first item of a list or the first character of a string.
+- [`flatten`](https://www.home-assistant.io/template-functions/flatten/): Flattens nested lists into a single flat list.
+- [`from_json`](https://www.home-assistant.io/template-functions/from_json/): Parses a JSON string into a Python object.
+- [`groupby`](https://www.home-assistant.io/template-functions/groupby/): Groups a list of items by a common attribute, producing a list of (grouper, list) pairs.
+- [`intersect`](https://www.home-assistant.io/template-functions/intersect/): Returns items common to both lists (set intersection).
+- [`items`](https://www.home-assistant.io/template-functions/items/): Returns the key/value pairs from a dictionary as a list of tuples.
+- [`last`](https://www.home-assistant.io/template-functions/last/): Returns the last item of a list or the last character of a string.
+- [`length`](https://www.home-assistant.io/template-functions/length/): Returns the number of items in a list, characters in a string, or keys in a dictionary. Also available as count.
+- [`map`](https://www.home-assistant.io/template-functions/map/): Applies a filter to each item or extracts an attribute from each item in a list.
+- [`merge_response`](https://www.home-assistant.io/template-functions/merge_response/): Merges action response dictionaries into a flat list.
+- [`reject`](https://www.home-assistant.io/template-functions/reject/): Filters a list, removing items that pass a given test. The opposite of select.
+- [`rejectattr`](https://www.home-assistant.io/template-functions/rejectattr/): Filters a list, removing items where a specified attribute passes a test. The opposite of selectattr.
+- [`reverse`](https://www.home-assistant.io/template-functions/reverse/): Reverses the order of items in a list or characters in a string.
+- [`select`](https://www.home-assistant.io/template-functions/select/): Filters a list, keeping only items that pass a given test.
+- [`selectattr`](https://www.home-assistant.io/template-functions/selectattr/): Filters a list, keeping only items where a specified attribute passes a test.
+- [`set`](https://www.home-assistant.io/template-functions/set/): Converts an iterable to a set, removing duplicate values.
+- [`shuffle`](https://www.home-assistant.io/template-functions/shuffle/): Randomly shuffles the items in a list.
+- [`slice`](https://www.home-assistant.io/template-functions/slice/): Slices a list into a specified number of sub-lists of roughly equal size.
+- [`sort`](https://www.home-assistant.io/template-functions/sort/): Sorts the items in a list, with optional attribute-based and reverse sorting.
+- [`sum`](https://www.home-assistant.io/template-functions/sum/): Sums all values in a list, with optional attribute extraction and start value.
+- [`symmetric_difference`](https://www.home-assistant.io/template-functions/symmetric_difference/): Returns items in either list but not in both.
+- [`to_json`](https://www.home-assistant.io/template-functions/to_json/): Serializes a value to a JSON string.
+- [`tuple`](https://www.home-assistant.io/template-functions/tuple/): Converts an iterable to a tuple.
+- [`union`](https://www.home-assistant.io/template-functions/union/): Returns all unique items from both lists (set union).
+- [`unique`](https://www.home-assistant.io/template-functions/unique/): Removes duplicate values from a list, keeping only unique items.
+
+## Comparison
+- [`eq`](https://www.home-assistant.io/template-functions/eq/): Tests if two values are equal. Also known as equalto or ==.
+- [`ge`](https://www.home-assistant.io/template-functions/ge/): Tests if a value is greater than or equal to another. Also known as >=.
+- [`gt`](https://www.home-assistant.io/template-functions/gt/): Tests if a value is greater than another. Also known as greaterthan or >.
+- [`le`](https://www.home-assistant.io/template-functions/le/): Tests if a value is less than or equal to another. Also known as <=.
+- [`lt`](https://www.home-assistant.io/template-functions/lt/): Tests if a value is less than another. Also known as lessthan or <.
+- [`ne`](https://www.home-assistant.io/template-functions/ne/): Tests if two values are not equal. Also known as !=.
+
+## Date & Time
+- [`as_datetime`](https://www.home-assistant.io/template-functions/as_datetime/): Converts a string or timestamp to a datetime object.
+- [`as_local`](https://www.home-assistant.io/template-functions/as_local/): Converts a datetime object to your local time zone.
+- [`as_timedelta`](https://www.home-assistant.io/template-functions/as_timedelta/): Parses an ISO 8601 duration string into a timedelta object.
+- [`as_timestamp`](https://www.home-assistant.io/template-functions/as_timestamp/): Converts a datetime object or string to a UNIX timestamp.
+- [`now`](https://www.home-assistant.io/template-functions/now/): Returns the current date and time in your local time zone.
+- [`relative_time`](https://www.home-assistant.io/template-functions/relative_time/): Returns a human-readable string describing how long ago a datetime was. (deprecated)
+- [`strptime`](https://www.home-assistant.io/template-functions/strptime/): Parses a time string with a specified format into a datetime object.
+- [`time_since`](https://www.home-assistant.io/template-functions/time_since/): Returns a human-readable string describing how much time has passed since a datetime.
+- [`time_until`](https://www.home-assistant.io/template-functions/time_until/): Returns a human-readable string describing how much time remains until a datetime.
+- [`timedelta`](https://www.home-assistant.io/template-functions/timedelta/): Creates a timedelta object from numeric time components.
+- [`timestamp_custom`](https://www.home-assistant.io/template-functions/timestamp_custom/): Formats a UNIX timestamp as a string using a custom format.
+- [`timestamp_local`](https://www.home-assistant.io/template-functions/timestamp_local/): Formats a UNIX timestamp as a local datetime string.
+- [`timestamp_utc`](https://www.home-assistant.io/template-functions/timestamp_utc/): Formats a UNIX timestamp as a UTC datetime string.
+- [`today_at`](https://www.home-assistant.io/template-functions/today_at/): Returns today's date combined with a specific time.
+- [`utcnow`](https://www.home-assistant.io/template-functions/utcnow/): Returns the current date and time in UTC.
+
+## Devices
+- [`device_attr`](https://www.home-assistant.io/template-functions/device_attr/): Returns the value of a specific attribute from a device.
+- [`device_entities`](https://www.home-assistant.io/template-functions/device_entities/): Returns a list of entity IDs associated with a given device.
+- [`device_id`](https://www.home-assistant.io/template-functions/device_id/): Returns the device ID for a given entity ID or device name.
+- [`device_name`](https://www.home-assistant.io/template-functions/device_name/): Returns the name of a device from a device ID or entity ID.
+- [`is_device_attr`](https://www.home-assistant.io/template-functions/is_device_attr/): Tests if a specific attribute of a device has a given value.
+
+## Encoding
+- [`base64_decode`](https://www.home-assistant.io/template-functions/base64_decode/): Decodes a base64-encoded string.
+- [`base64_encode`](https://www.home-assistant.io/template-functions/base64_encode/): Encodes a string or bytes to a base64 string.
+- [`from_hex`](https://www.home-assistant.io/template-functions/from_hex/): Decodes a hexadecimal string into bytes.
+- [`md5`](https://www.home-assistant.io/template-functions/md5/): Calculates the MD5 hash of a string.
+- [`pack`](https://www.home-assistant.io/template-functions/pack/): Packs a value into bytes using a Python struct format string.
+- [`sha1`](https://www.home-assistant.io/template-functions/sha1/): Calculates the SHA1 hash of a string.
+- [`sha256`](https://www.home-assistant.io/template-functions/sha256/): Calculates the SHA256 hash of a string.
+- [`sha512`](https://www.home-assistant.io/template-functions/sha512/): Calculates the SHA512 hash of a string.
+- [`unpack`](https://www.home-assistant.io/template-functions/unpack/): Unpacks bytes into a value using a Python struct format string.
+
+## Entities
+- [`config_entry_attr`](https://www.home-assistant.io/template-functions/config_entry_attr/): Gets a specific attribute from a config entry.
+- [`config_entry_id`](https://www.home-assistant.io/template-functions/config_entry_id/): Gets the config entry ID from an entity ID.
+- [`entity_name`](https://www.home-assistant.io/template-functions/entity_name/): Gets the friendly name of an entity from its entity ID.
+- [`integration_entities`](https://www.home-assistant.io/template-functions/integration_entities/): Returns a list of entity IDs tied to an integration or config entry.
+- [`is_hidden_entity`](https://www.home-assistant.io/template-functions/is_hidden_entity/): Tests if an entity is hidden in the entity registry.
+
+## Floors
+- [`floor_areas`](https://www.home-assistant.io/template-functions/floor_areas/): Returns a list of area IDs that belong to a given floor.
+- [`floor_entities`](https://www.home-assistant.io/template-functions/floor_entities/): Returns a list of entity IDs for all entities on a given floor.
+- [`floor_id`](https://www.home-assistant.io/template-functions/floor_id/): Returns the floor ID for a given floor name, area name, device ID, or entity ID.
+- [`floor_name`](https://www.home-assistant.io/template-functions/floor_name/): Returns the friendly name of a floor from its ID, area name, device ID, or entity ID.
+- [`floors`](https://www.home-assistant.io/template-functions/floors/): Returns a list of all floor IDs in your Home Assistant instance.
+
+## Functional
+- [`apply`](https://www.home-assistant.io/template-functions/apply/): Calls a function with a value, letting you pass any function into places where a filter is expected.
+- [`as_function`](https://www.home-assistant.io/template-functions/as_function/): Turns a template macro into a reusable function you can pass to map, select, and reject.
+- [`contains`](https://www.home-assistant.io/template-functions/contains/): Tests if a value contains another value. Works with strings, lists, and dictionaries.
+- [`cycler`](https://www.home-assistant.io/template-functions/cycler/): Creates an object that cycles through a list of values. Useful for alternating between values in a loop.
+- [`dict`](https://www.home-assistant.io/template-functions/dict/): Creates a dictionary from keyword arguments.
+- [`iif`](https://www.home-assistant.io/template-functions/iif/): Shorthand for basic if/else logic in a single expression.
+- [`joiner`](https://www.home-assistant.io/template-functions/joiner/): Creates a helper that joins loop iterations with a separator, returning an empty string on the first call.
+- [`lipsum`](https://www.home-assistant.io/template-functions/lipsum/): Generates lorem ipsum placeholder text. Useful for testing and prototyping templates.
+- [`namespace`](https://www.home-assistant.io/template-functions/namespace/): Creates a mutable namespace object for storing variables across loop scopes in templates.
+- [`ord`](https://www.home-assistant.io/template-functions/ord/): Returns the Unicode code point for a single character.
+- [`random`](https://www.home-assistant.io/template-functions/random/): Chooses a random value from a list. Returns a different value each time the template is evaluated.
+- [`range`](https://www.home-assistant.io/template-functions/range/): Generates a sequence of numbers, like Python's range(). Commonly used for looping a specific number of times.
+- [`version`](https://www.home-assistant.io/template-functions/version/): Converts a string into a version object that supports comparison operators.
+- [`zip`](https://www.home-assistant.io/template-functions/zip/): Zips multiple iterables together into a list of tuples, pairing elements by position.
+
+## Labels
+- [`label_areas`](https://www.home-assistant.io/template-functions/label_areas/): Returns a list of area IDs that have a specific label assigned.
+- [`label_description`](https://www.home-assistant.io/template-functions/label_description/): Returns the description of a label from its ID.
+- [`label_devices`](https://www.home-assistant.io/template-functions/label_devices/): Returns a list of device IDs that have a specific label assigned.
+- [`label_entities`](https://www.home-assistant.io/template-functions/label_entities/): Returns a list of entity IDs that have a specific label assigned.
+- [`label_id`](https://www.home-assistant.io/template-functions/label_id/): Returns the label ID for a given label name.
+- [`label_name`](https://www.home-assistant.io/template-functions/label_name/): Returns the friendly name of a label from its ID.
+- [`labels`](https://www.home-assistant.io/template-functions/labels/): Returns a list of all label IDs, or the labels assigned to a specific entity, device, or area.
+
+## Math
+- [`abs`](https://www.home-assistant.io/template-functions/abs/): Returns the absolute value of a number.
+- [`acos`](https://www.home-assistant.io/template-functions/acos/): Returns the arc cosine (inverse cosine) of a value, in radians.
+- [`asin`](https://www.home-assistant.io/template-functions/asin/): Returns the arc sine (inverse sine) of a value, in radians.
+- [`atan`](https://www.home-assistant.io/template-functions/atan/): Returns the arc tangent (inverse tangent) of a value, in radians.
+- [`atan2`](https://www.home-assistant.io/template-functions/atan2/): Returns the four-quadrant arc tangent of y/x, in radians.
+- [`average`](https://www.home-assistant.io/template-functions/average/): Calculates the arithmetic mean of a list of values.
+- [`bitwise_and`](https://www.home-assistant.io/template-functions/bitwise_and/): Performs a bitwise AND operation on two values.
+- [`bitwise_or`](https://www.home-assistant.io/template-functions/bitwise_or/): Performs a bitwise OR operation on two values.
+- [`bitwise_xor`](https://www.home-assistant.io/template-functions/bitwise_xor/): Performs a bitwise XOR (exclusive OR) operation on two values.
+- [`clamp`](https://www.home-assistant.io/template-functions/clamp/): Constrains a value between a minimum and maximum bound.
+- [`cos`](https://www.home-assistant.io/template-functions/cos/): Returns the cosine of a value given in radians.
+- [`divisibleby`](https://www.home-assistant.io/template-functions/divisibleby/): Tests whether a number is divisible by another number.
+- [`e`](https://www.home-assistant.io/template-functions/e/): The mathematical constant e (Euler's number), approximately 2.71828.
+- [`even`](https://www.home-assistant.io/template-functions/even/): Tests whether a number is even.
+- [`log`](https://www.home-assistant.io/template-functions/log/): Returns the logarithm of a value with an optional base (default is natural logarithm).
+- [`max`](https://www.home-assistant.io/template-functions/max/): Returns the largest value from a list of values.
+- [`median`](https://www.home-assistant.io/template-functions/median/): Calculates the statistical median (middle value) of a list of values.
+- [`min`](https://www.home-assistant.io/template-functions/min/): Returns the smallest value from a list of values.
+- [`odd`](https://www.home-assistant.io/template-functions/odd/): Tests whether a number is odd.
+- [`pi`](https://www.home-assistant.io/template-functions/pi/): The mathematical constant pi, approximately 3.14159.
+- [`remap`](https://www.home-assistant.io/template-functions/remap/): Remaps a value from one numeric range to another, with optional stepping and edge handling.
+- [`sin`](https://www.home-assistant.io/template-functions/sin/): Returns the sine of a value given in radians.
+- [`sqrt`](https://www.home-assistant.io/template-functions/sqrt/): Returns the square root of a value.
+- [`statistical_mode`](https://www.home-assistant.io/template-functions/statistical_mode/): Returns the most commonly occurring value in a list of values.
+- [`tan`](https://www.home-assistant.io/template-functions/tan/): Returns the tangent of a value given in radians.
+- [`tau`](https://www.home-assistant.io/template-functions/tau/): The mathematical constant tau (2 * pi), approximately 6.28318.
+- [`wrap`](https://www.home-assistant.io/template-functions/wrap/): Wraps a value cyclically within a range.
+
+## Regex
+- [`match`](https://www.home-assistant.io/template-functions/match/): Template test that checks if a string matches a regular expression at the beginning.
+- [`regex_findall`](https://www.home-assistant.io/template-functions/regex_findall/): Finds all occurrences of a regular expression pattern in a string and returns them as a list.
+- [`regex_findall_index`](https://www.home-assistant.io/template-functions/regex_findall_index/): Finds all occurrences of a regex pattern and returns the match at a specific index.
+- [`regex_match`](https://www.home-assistant.io/template-functions/regex_match/): Tests if a string matches a regular expression pattern at the beginning.
+- [`regex_replace`](https://www.home-assistant.io/template-functions/regex_replace/): Replaces all occurrences of a regular expression pattern in a string.
+- [`regex_search`](https://www.home-assistant.io/template-functions/regex_search/): Searches for a regular expression pattern anywhere in a string.
+- [`search`](https://www.home-assistant.io/template-functions/search/): Template test that checks if a string contains a regular expression pattern anywhere.
+
+## Repairs
+- [`issue`](https://www.home-assistant.io/template-functions/issue/): Returns a specific repair issue by domain and issue ID, or None if it does not exist.
+- [`issues`](https://www.home-assistant.io/template-functions/issues/): Returns all active repair issues currently open in Home Assistant.
+
+## States
+- [`closest`](https://www.home-assistant.io/template-functions/closest/): Finds the entity closest to a given location, home, or another entity.
+- [`distance`](https://www.home-assistant.io/template-functions/distance/): Calculates the distance in kilometers between two points or from home.
+- [`expand`](https://www.home-assistant.io/template-functions/expand/): Expands groups and zones into a sorted list of individual entity state objects.
+- [`has_value`](https://www.home-assistant.io/template-functions/has_value/): Tests if an entity exists and has a valid state (not unavailable or unknown).
+- [`is_state`](https://www.home-assistant.io/template-functions/is_state/): Tests if an entity is in a specific state.
+- [`is_state_attr`](https://www.home-assistant.io/template-functions/is_state_attr/): Tests if a specific attribute of an entity has a given value.
+- [`state_attr`](https://www.home-assistant.io/template-functions/state_attr/): Returns the value of a specific attribute from an entity's state.
+- [`state_attr_translated`](https://www.home-assistant.io/template-functions/state_attr_translated/): Returns the translated value of a specific attribute from an entity's state.
+- [`state_translated`](https://www.home-assistant.io/template-functions/state_translated/): Returns the translated state value of an entity in your configured language.
+- [`states`](https://www.home-assistant.io/template-functions/states/): Returns the state value of an entity, or lets you iterate over all entity states.
+
+## Strings
+- [`capitalize`](https://www.home-assistant.io/template-functions/capitalize/): Capitalizes the first character of a string and lowercases the rest.
+- [`center`](https://www.home-assistant.io/template-functions/center/): Centers a string in a field of a given width, padding with spaces.
+- [`escape`](https://www.home-assistant.io/template-functions/escape/): Escapes HTML special characters in a string so they display as literal text.
+- [`filesizeformat`](https://www.home-assistant.io/template-functions/filesizeformat/): Formats a byte count as a human-readable file size string like 1.2 MB.
+- [`forceescape`](https://www.home-assistant.io/template-functions/forceescape/): Escapes HTML special characters, even on strings already marked as safe.
+- [`format`](https://www.home-assistant.io/template-functions/format/): Formats a string using printf-style placeholders like %s, %d, and %f.
+- [`indent`](https://www.home-assistant.io/template-functions/indent/): Indents text by a given number of spaces, with options for the first line and blank lines.
+- [`join`](https://www.home-assistant.io/template-functions/join/): Joins a list of values into a single string with a separator between each element.
+- [`lower`](https://www.home-assistant.io/template-functions/lower/): Converts all characters in a string to lowercase.
+- [`ordinal`](https://www.home-assistant.io/template-functions/ordinal/): Converts a number to its ordinal string representation (1st, 2nd, 3rd, and so on).
+- [`pprint`](https://www.home-assistant.io/template-functions/pprint/): Pretty-prints a value in a readable format, useful for debugging.
+- [`replace`](https://www.home-assistant.io/template-functions/replace/): Replaces all occurrences of a substring in a string.
+- [`string`](https://www.home-assistant.io/template-functions/string/): Converts a value to a string.
+- [`striptags`](https://www.home-assistant.io/template-functions/striptags/): Strips HTML tags from a string, leaving only the text content.
+- [`title`](https://www.home-assistant.io/template-functions/title/): Converts a string to title case, capitalizing the first letter of each word.
+- [`trim`](https://www.home-assistant.io/template-functions/trim/): Removes leading and trailing whitespace from a string.
+- [`truncate`](https://www.home-assistant.io/template-functions/truncate/): Truncates a string to a specified length, appending an ellipsis if needed.
+- [`upper`](https://www.home-assistant.io/template-functions/upper/): Converts all characters in a string to uppercase.
+- [`urlencode`](https://www.home-assistant.io/template-functions/urlencode/): Encodes a string or dictionary for use in a URL query string.
+- [`urlize`](https://www.home-assistant.io/template-functions/urlize/): Converts URLs in plain text into clickable HTML links.
+- [`wordcount`](https://www.home-assistant.io/template-functions/wordcount/): Returns the number of words in a string.
+- [`wordwrap`](https://www.home-assistant.io/template-functions/wordwrap/): Wraps a string to a specified line length.
+- [`xmlattr`](https://www.home-assistant.io/template-functions/xmlattr/): Renders a dictionary as XML/HTML attributes.
+
+## Type Checks
+- [`boolean`](https://www.home-assistant.io/template-functions/boolean/): Tests if a value is a boolean.
+- [`callable`](https://www.home-assistant.io/template-functions/callable/): Tests if a value is callable (i.e., a function or method).
+- [`defined`](https://www.home-assistant.io/template-functions/defined/): Tests if a variable is defined.
+- [`divisibleby`](https://www.home-assistant.io/template-functions/divisibleby/): Tests whether a number is divisible by another number.
+- [`escaped`](https://www.home-assistant.io/template-functions/escaped/): Tests if a string has been escaped (marked safe).
+- [`float`](https://www.home-assistant.io/template-functions/float/): Tests if a value is a float, or converts a value to a float.
+- [`in`](https://www.home-assistant.io/template-functions/in/): Tests if a value is in a sequence.
+- [`integer`](https://www.home-assistant.io/template-functions/integer/): Tests if a value is an integer, or converts a value to an integer.
+- [`iterable`](https://www.home-assistant.io/template-functions/iterable/): Tests if a value can be iterated over.
+- [`list`](https://www.home-assistant.io/template-functions/list/): Tests if a value is a list, or converts a value to a list.
+- [`lower`](https://www.home-assistant.io/template-functions/lower_check/): Tests if a string is all lowercase.
+- [`mapping`](https://www.home-assistant.io/template-functions/mapping/): Tests if a value is a mapping (dict-like).
+- [`none`](https://www.home-assistant.io/template-functions/none/): Tests if a value is None.
+- [`number`](https://www.home-assistant.io/template-functions/number/): Tests if a value is a number.
+- [`sameas`](https://www.home-assistant.io/template-functions/sameas/): Tests if a value is the same object as another value.
+- [`sequence`](https://www.home-assistant.io/template-functions/sequence/): Tests if a value is a sequence (list or string).
+- [`string`](https://www.home-assistant.io/template-functions/string_check/): Tests if a value is a string.
+- [`undefined`](https://www.home-assistant.io/template-functions/undefined/): Tests if a variable is undefined.
+- [`upper`](https://www.home-assistant.io/template-functions/upper_check/): Tests if a string is all uppercase.
