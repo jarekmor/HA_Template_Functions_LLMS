@@ -70,14 +70,14 @@ An `<h2>` tag acts as a sentinel that stops the category walk before it reaches 
 Page structure                Script output
 ─────────────────────         ─────────────────────────────────
 ### Areas          ──────┐    ## Areas
-  area_devices            │   - [`area_devices`](...): Returns ...
-  areas                   │   - [`areas`](...): Returns ...
+  area_devices           │   - [`area_devices`](...): Returns ...
+  areas                  │   - [`areas`](...): Returns ...
 ### Math           ──┐   │
   abs                │   │    ## Math
   ...                │   │    - [`abs`](...): Returns ...
                      │   │
-## All functions    │   │    (flat list used as source of truth,
-  [`abs`] - ...  ───┘   │     not included in output)
+## All functions     │   │    (flat list used as source of truth,
+  [`abs`] - ...   ───┘   │     not included in output)
   [`area_devices`] - ... ┘
 ```
 
