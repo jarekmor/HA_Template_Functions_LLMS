@@ -30,10 +30,7 @@ This repo applies that standard to the Home Assistant template functions referen
 Just grab `llms.txt` from this repo and point your tool at it:
 
 ```bash
-# Claude Code — reference it in a session
-claude --context llms.txt "How do I get all entities in a specific area?"
-
-# Or copy it into your HA project
+# Copy it into your HA project
 cp llms.txt ~/my-ha-project/llms.txt
 ```
 
